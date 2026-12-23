@@ -1,6 +1,6 @@
 # twice-catalog
 
-Catalogue d'albums de l'app **Verso** (deux albums par jour : un recto dans un genre que tu écoutes, un verso dans un genre à explorer).
+Catalogue d'albums de l'app **Twinyl** (deux albums par jour : un recto dans un genre que tu écoutes, un verso dans un genre à explorer).
 
 - `catalog.json` : genres et albums (classiques, « à creuser » et pépites), avec pochettes et liens Deezer / Apple Music.
 - Textes en français (`pitch`) et en anglais (`pitchEn`). Mis à jour automatiquement par le workflow « Catalogue » du dépôt de l'app.
